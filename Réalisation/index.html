@@ -1,36 +1,293 @@
-
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FORGE - Ideas into impact</title>
+    <title>FORGE - Ideas into Impact</title>
     <link rel="stylesheet" href="style.css">
 </head>
-</head>
+
 <body>
 
-<header>
-    <div class="logo">FORGE</div>
-    <nav>
-        <a href="#accueil">Accueil</a>
-        <a href="#produits">Produits</a>
-        <a href="#idees">Idées</a>
-    </nav>
-</header>
+    <!-- HEADER -->
+    <header>
+        <a href="#home" class="logo">FORGE<span>.</span></a>
 
-<div class="hero" >
-    <h1>Your idea. <span>Their product.</span></h1>
-    <p>
-        Partage tes idées, améliore les produits de demain
-        et gagne 10€ si ton idée est adoptée.
-    </p>
-    <button >
-        Participer maintenant
-    </button>
-</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#share">Share an idea</a>
+        </nav>
 
+        <a href="#share" class="btn">Share your idea ↗</a>
+    </header>
 
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <span class="tag">IDEAS INTO IMPACT</span>
+
+                <h1>Your ideas can change <span>everything.</span></h1>
+
+                <p>
+                    Every great improvement starts with a simple idea.
+                    Share yours, discover new perspectives and help
+                    build better solutions together.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#share" class="btn">Share your idea ↗</a>
+                    <a href="#explore" class="btn-outline">Explore ideas</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <span>✦ THE IDEA OF THE DAY</span>
+
+                <h2>Small ideas.<br>Big possibilities.</h2>
+
+                <div class="featured-idea">
+                    <span>PRODUCT IDEA</span>
+                    <p>
+                        Make reusable water bottles smarter with
+                        a simple hydration reminder.
+                    </p>
+                </div>
+
+                <div class="stats">
+                    <div>
+                        <strong>3</strong>
+                        <small>Ideas</small>
+                    </div>
+
+                    <div>
+                        <strong>26</strong>
+                        <small>Votes</small>
+                    </div>
+
+                    <div>
+                        <strong>∞</strong>
+                        <small>Possibilities</small>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- EXPLORE -->
+        <section id="explore">
+
+            <div class="section-heading">
+                <span class="tag">DISCOVER</span>
+                <h2>Every idea has a place.</h2>
+                <p>Choose your space and start creating change.</p>
+            </div>
+
+            <div class="categories">
+
+                <article class="category">
+                    <div class="emoji">📦</div>
+                    <h3>Product ideas</h3>
+                    <p>
+                        Suggest features, improvements or new ways
+                        to make products better.
+                    </p>
+                    <a href="#share">Share a product idea ↗</a>
+                </article>
+
+                <article class="category">
+                    <div class="emoji">💡</div>
+                    <h3>General ideas</h3>
+                    <p>
+                        Talk about technology, education, everyday
+                        life or anything worth improving.
+                    </p>
+                    <a href="#share">Share a general idea ↗</a>
+                </article>
+
+                <article class="category">
+                    <div class="emoji">✦</div>
+                    <h3>FORGE AI</h3>
+                    <p>
+                        Discover common themes and understand
+                        community feedback.
+                    </p>
+                    <a href="#forge-ai">Discover FORGE AI ↗</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SHARE AN IDEA -->
+        <section class="workspace" id="share">
+
+            <div class="section-heading">
+                <span class="tag">YOUR VOICE MATTERS</span>
+                <h2>Put your idea out there.</h2>
+                <p>Every improvement begins with a suggestion.</p>
+            </div>
+
+            <div class="layout">
+
+                <div class="panel">
+                    <h3>Submit an idea ✦</h3>
+                    <p>Tell the community what you think.</p>
+
+                    <form>
+
+                        <label for="type">Idea type</label>
+                        <select id="type">
+                            <option>Product idea</option>
+                            <option>General idea</option>
+                        </select>
+
+                        <label for="title">Idea title</label>
+                        <input
+                            type="text"
+                            id="title"
+                            placeholder="e.g. A smarter school bag"
+                        >
+
+                        <label for="product">Product name</label>
+                        <input
+                            type="text"
+                            id="product"
+                            placeholder="e.g. Smart water bottle"
+                        >
+
+                        <label for="category">Category</label>
+                        <select id="category">
+                            <option>Technology</option>
+                            <option>Education</option>
+                            <option>Environment</option>
+                            <option>Daily life</option>
+                            <option>Other</option>
+                        </select>
+
+                        <label for="description">Describe your idea</label>
+                        <textarea
+                            id="description"
+                            placeholder="Describe your idea..."
+                        ></textarea>
+
+                        <button type="button" class="btn full">
+                            Publish my idea ↗
+                        </button>
+
+                    </form>
+                </div>
+
+                <!-- COMMUNITY IDEAS -->
+                <div class="community">
+
+                    <h2>Community ideas</h2>
+                    <p>Discover ideas and support the ones you love.</p>
+
+                    <div class="idea-list">
+
+                        <article class="idea-card">
+                            <span class="idea-type">PRODUCT IDEA</span>
+                            <h3>A smarter water bottle</h3>
+                            <p>
+                                Add a simple reminder that helps people
+                                remember to drink water.
+                            </p>
+                            <div class="idea-footer">
+                                <span>Technology · Reusable water bottle</span>
+                                <span>▲ 8 votes</span>
+                            </div>
+                        </article>
+
+                        <article class="idea-card">
+                            <span class="idea-type">GENERAL IDEA</span>
+                            <h3>A student skill-sharing community</h3>
+                            <p>
+                                Create a place where students can teach
+                                each other skills for free.
+                            </p>
+                            <div class="idea-footer">
+                                <span>Education</span>
+                                <span>▲ 12 votes</span>
+                            </div>
+                        </article>
+
+                        <article class="idea-card">
+                            <span class="idea-type">GENERAL IDEA</span>
+                            <h3>Less plastic in local shops</h3>
+                            <p>
+                                Encourage reusable packaging and reward
+                                customers who bring their own bags.
+                            </p>
+                            <div class="idea-footer">
+                                <span>Environment</span>
+                                <span>▲ 6 votes</span>
+                            </div>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FORGE AI -->
+        <section class="ai-section" id="forge-ai">
+
+            <div class="section-heading">
+                <span class="tag">FORGE AI</span>
+                <h2>From community ideas to useful insights.</h2>
+                <p>
+                    Organize feedback and identify topics that matter
+                    to the community.
+                </p>
+            </div>
+
+            <div class="ai-box">
+
+                <div>
+                    <h3>Understand the ideas behind the ideas.</h3>
+                    <p>
+                        FORGE AI represents a space for analyzing
+                        community suggestions and finding common themes.
+                    </p>
+                    <a href="#explore" class="btn ai-button">
+                        Explore ideas
+                    </a>
+                </div>
+
+                <div class="ai-result">
+                    <h3>Community overview</h3>
+
+                    <article>
+                        <h4>Technology</h4>
+                        <p>Ideas about useful products and everyday improvements.</p>
+                    </article>
+
+                    <article>
+                        <h4>Education</h4>
+                        <p>Ideas that encourage students to learn and share skills.</p>
+                    </article>
+
+                    <article>
+                        <h4>Environment</h4>
+                        <p>Ideas that can help reduce waste in local communities.</p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <strong>FORGE.</strong>
+        <p>Built for curious minds and better solutions.</p>
+        <p>© 2026 FORGE</p>
+    </footer>
 
 </body>
 </html>
